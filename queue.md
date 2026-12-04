@@ -55,6 +55,45 @@
 - [ ] 2026 | bh-usa | [Hunting LANDFALL: From Overlooked Images to State-Linked Mobile Spyware](https://i.blackhat.com/BH-USA-26/Presentations/Itay%20Cohen%20_%20Black%20Hat%202026%20-%20Landfall.pdf)
 - [ ] 2026 | bh-usa | [LANJack: Turning Ads into IoT Recon Tools](https://i.blackhat.com/BH-USA-26/Presentations/USA-26-Pedael-LANJack-WP.pdf)
 
+## Black Hat Asia 2026
+
+- [ ] 2026 | bh-asia | [Practical Attacks Against Smartphone Boot ROMs](https://i.blackhat.com/Asia-26/Presentations/BHAS26-Wade-Practical-Attacks-REV01.pdf)
+- [ ] 2026 | bh-asia | [Qualcomm BootROM: A Journey Through Sahara](https://i.blackhat.com/Asia-26/Presentations/BHAS26-Kozlov-Anufrienko-Qualcom-REV01.pdf)
+- [ ] 2026 | bh-asia | [The Rentable IoT Meltdown: Mass Scale Hijacking of Shared Mobility and EV-Charging Fleets](https://i.blackhat.com/Asia-26/Presentations/BHAS26-Shi-The%20Rentable%20IoT.pdf)
+- [ ] 2026 | bh-asia | [AlgoBuster: Systematic Algorithmic Brute-Force Attacks Against UDS Security Access in Automotive ECUs](https://i.blackhat.com/Asia-26/Presentations/BHAS26_Jianchi_AlgoBuster.pdf)
+- [ ] 2026 | bh-asia | [Overkill: Hijacking a Wi-Fi 7 Chip for SYSTEM Privileges](https://i.blackhat.com/Asia-26/Presentations/BHAS26-Stauffer-Gur-Overkill-slides.pdf)
+- [ ] 2026 | bh-asia | [We'll Eat Your Serial for Breakfast: Exploiting Serial-to-IP Converters in Critical Infrastructure](https://i.blackhat.com/Asia-26/Presentations/BHAS26-LaSpina-Well-Eat-You.pdf)
+- [ ] 2026 | bh-asia | [When Flash Reveals Its Secrets: Advanced Glitching Leveraging Hidden CPU–eMMC Behavior](https://i.blackhat.com/Asia-26/Presentations/BHAS26-Zhang-When-Flash-Reveals-Its.pdf)
+- [ ] 2026 | bh-asia | [WhisperPair: A Security Analysis of Google Fast Pair](https://i.blackhat.com/Asia-26/Presentations/BHAS26-Wyns-WhisperPair-A-Securi.pdf)
+- [ ] 2026 | bh-asia | [AirSnitch: Breaking Client Isolation in Wi-Fi Networks](https://i.blackhat.com/Asia-26/Presentations/Asia-26-Vanhoef-AirSnitch-Breaking-Client-Isol.pdf)
+- [ ] 2026 | bh-asia | [VsyncBreaker: Subverting Screen Trust via State Disruption and ONE-WAY Flooding](https://i.blackhat.com/Asia-26/Presentations/BHAS26-WeiminCheng-VsyncBreaker.pdf)
+
+## Black Hat USA 2025
+
+- [ ] 2025 | bh-usa | [Racing for Privilege: Leaking Privileged Memory From Any Intel System Using a Microarchitectural Race Condition](https://i.blackhat.com/BH-USA-25/Presentations/Ruegge-Racing-For-Privilege.pdf)
+- [ ] 2025 | bh-usa | [Booting into Breaches: Hunting Windows SecureBoot's Remote Attack Surfaces](https://i.blackhat.com/BH-USA-25/Presentations/US-25-Yang-Booting-into-breaches-Wednesday.pdf)
+- [ ] 2025 | bh-usa | [Uncovering 'NASty' 5G Baseband Vulnerabilities through Dependency-Aware Fuzzing](https://i.blackhat.com/BH-USA-25/Presentations/BHUS25-Ranjbar.pdf)
+- [ ] 2025 | bh-usa | [Breaking Chains: Hacking Android Key Attestation](https://i.blackhat.com/BH-USA-25/Presentations/US-25-Gonzalez-BreakingChains-Hacking-Android-Key-Attestation-Wednesday.pdf)
+- [ ] 2025 | bh-usa | [E-Trojans: Ransomware, Tracking, DoS, and Data Leaks on Xiaomi Electric Scooters](https://i.blackhat.com/BH-USA-25/Presentations/USA-25-Casagrande-ETrojans-Ransomware-Tracking-Dos-Leak-Battery.pdf)
+- [ ] 2025 | bh-usa | [Turning Camera Surveillance on its Axis](https://i.blackhat.com/BH-USA-25/Presentations/US-25-Moshe-Turning-Camera-Surveillance-on-its-Axis-Wednesday.pdf)
+- [ ] 2025 | bh-usa | [Ghosts in the Machine Check - Conjuring Hardware Failures to Breach CPU Privilege Boundaries](https://i.blackhat.com/BH-USA-25/Presentations/US-25-Domas-Ghosts-in-the-Machine-Check-Wednesday.pdf)
+- [ ] 2025 | bh-usa | [Shade BIOS: Unleashing the Full Stealth of UEFI Malware](https://i.blackhat.com/BH-USA-25/Presentations/USA-25-Matsuo-Shade-BIOS-Unleashing-the-Full-Stealth-of-UEFI-Malware-Wednesday-V2.pdf)
+- [ ] 2025 | bh-usa | [Derandomizing the Location of Security-Critical Kernel Objects in the Linux Kernel](https://i.blackhat.com/BH-USA-25/Presentations/US-25-Maar-Derandomizing-the-Location-of-Security-Critical-Kernel-Objects-in-the-Linux-Kernel-Wednesday.pdf)
+- [ ] 2025 | bh-usa | [Tracking the Tractors: Analyzing Smart Farming Automation Systems for Fun and Profit](https://i.blackhat.com/BH-USA-25/Presentations/USA-25-Eberstaller-Rader-Tracking-the-Tractors-Analyzing-Smart-Farming-Automation-Systems-for-Fun-and-Profit.pdf)
+- [ ] 2025 | bh-usa | [No VPN Needed? Cryptographic Attacks Against the OPC UA Protocol](https://i.blackhat.com/BH-USA-25/Presentations/USA-25-Tervoort-No-VPN-Needed-Cryptographic-Attacks.pdf)
+- [ ] 2025 | bh-usa | [Coroutine Frame-Oriented Programming: Breaking Control Flow Integrity by Abusing Modern C++](https://i.blackhat.com/BH-USA-25/Presentations/USA-25-Bajo-Coroutine-Frame-Oriented-Programming-Breaking.pdf)
+
+## Black Hat Asia 2025
+
+- [ ] 2025 | bh-asia | [Remote Exploitation of Nissan Leaf: Controlling Critical Body Elements from the Internet](https://i.blackhat.com/Asia-25/Asia-25-Evdokimov-Remote-Exploitation-of-Nissan-Leaf.pdf)
+- [ ] 2025 | bh-asia | [Double Tap at the Blackbox: Hacking a Car Remotely Twice with MiTM](https://i.blackhat.com/Asia-25/Asia-25-Cao-DoubleTap-Blackbox.pdf)
+- [ ] 2025 | bh-asia | [A Closer Look at the Gaps in the Grid: New Vulnerabilities and Exploits Affecting Solar Power Systems](https://i.blackhat.com/Asia-25/Asia-25-dosSantos-A-Closer-Look-at-the-Gaps-in-the-Grid.pdf)
+- [ ] 2025 | bh-asia | [QuickShell: Sharing is Caring About an RCE Attack Chain on Quick Share](https://i.blackhat.com/Asia-25/Asia-25-Yair-QuickShell-Sharing-is-Caring.pdf)
+- [ ] 2025 | bh-asia | [Watch Your Phone: Novel USB-Based File Access Attacks Against Mobile Devices](https://i.blackhat.com/Asia-25/Asia-25-Draschbacher-Watch-Your-Phone.pdf)
+- [ ] 2025 | bh-asia | [KernelSnitch: Leaking Kernel Heap Pointers by Exploiting Software-Induced Side-Channel Leakage of Kernel Hash Tables](https://i.blackhat.com/Asia-25/Asia-25-Maar-KernelSnitch.pdf)
+- [ ] 2025 | bh-asia | [Dismantling the SEOS Protocol](https://i.blackhat.com/Asia-25/Asia-25-Iceman-dismantling-the-seos-protocol.pdf)
+- [ ] 2025 | bh-asia | [State Manipulation: Unveiling New Attack Vectors in Bluetooth Vulnerability Discovery through Protocol State Machine Reconfiguration](https://i.blackhat.com/Asia-25/Asia-25-Li-State-Manipulation.pdf)
+
 ## 過去の重要な発表
 
 - [x] 2015 | bh-usa | [Remote Exploitation of an Unaltered Passenger Vehicle](https://www.ioactive.com/pdfs/IOActive_Remote_Car_Hacking.pdf) → [summaries/2015-bh-usa/automotive/jeep-remote-exploitation.md](summaries/2015-bh-usa/automotive/jeep-remote-exploitation.md)
