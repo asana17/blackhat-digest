@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          fetch-depth: 1
+          fetch-depth: 0
 
       - name: Refill queue.md from Black Hat sessions.json
         run: python3 scripts/refill_queue.py
@@ -33,5 +33,6 @@ jobs:
             echo "変更なし"
           else
             git commit -m "Refill queue $(date -u +%Y-%m-%d)"
-            git push
+            git pull --rebase -X ours origin main
+            git push origin main
           fi

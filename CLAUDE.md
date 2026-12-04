@@ -23,7 +23,7 @@ queue.md への発表の追加は別のワークフロー(refill-queue.yml)が�
 
 ```yaml
 ---
-title: "発表の英語タイトル"
+title: "queue.md の行のタイトルをそのまま写す"
 title_ja: "日本語の短い題"
 event: Black Hat USA
 year: 2015
@@ -34,6 +34,7 @@ source_type: primary
 ---
 ```
 
+- `title`: queue.md のタイトルと1文字も変えない(処理済みの判定に使う)
 - `read_date`: 実行した日(UTC)
 - `source_type`: 公式資料なら `primary`、ブログや報道なら `secondary`
 

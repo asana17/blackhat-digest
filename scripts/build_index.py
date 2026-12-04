@@ -1,4 +1,7 @@
-"""summaries/ の front matter から README.md の一覧と topics/*.md を作り直す。"""
+"""summaries/ の front matter から README.md の一覧と topics/*.md を作り直す。
+
+あわせて、サマリがある発表の queue.md の行を処理済み([x])にそろえる。
+"""
 import pathlib
 import re
 
@@ -6,6 +9,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SUMMARIES = ROOT / "summaries"
 TOPICS = ROOT / "topics"
 README = ROOT / "README.md"
+QUEUE = ROOT / "queue.md"
 START = "<!-- INDEX:START -->"
 END = "<!-- INDEX:END -->"
 
@@ -50,9 +54,31 @@ def row(e, prefix):
 HEADER = "| 読んだ日 | 年 | イベント | タイトル | タグ |\n|---|---|---|---|---|"
 
 
+def norm(title):
+    return re.sub(r"[^a-z0-9]", "", title.lower())
+
+
+def sync_queue(entries):
+    """サマリがあるのに未処理のままの行を [x] にする(push時の競合で状態が失われた場合の復旧)。"""
+    if not QUEUE.exists():
+        return
+    done = {norm(e.get("title", "")): e["path"] for e in entries if e.get("title")}
+    lines = QUEUE.read_text(encoding="utf-8").splitlines()
+    fixed = 0
+    for i, line in enumerate(lines):
+        parts = [p.strip() for p in line.split("|")]
+        if line.startswith("- [ ]") and len(parts) >= 3 and norm(parts[2]) in done:
+            lines[i] = "- [x]" + line[5:].rstrip() + f" → {done[norm(parts[2])]}"
+            fixed += 1
+    if fixed:
+        QUEUE.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        print(f"queue.md の {fixed}行を処理済みにした")
+
+
 def main():
     entries = [e for e in (parse(p) for p in SUMMARIES.rglob("*.md")) if e]
     entries.sort(key=lambda e: (e.get("read_date", ""), e["path"]), reverse=True)
+    sync_queue(entries)
 
     body = "\n".join([HEADER] + [row(e, "") for e in entries])
     readme = README.read_text(encoding="utf-8")
