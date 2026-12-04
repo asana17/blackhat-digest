@@ -64,4 +64,4 @@
 - [ ] 2023 | bh-eu | LogoFAIL: Security Implications of Image Parsing During System Boot |
 - [ ] 2015 | bh-usa | Exploiting the DRAM Rowhammer Bug to Gain Kernel Privileges | https://www.blackhat.com/docs/us-15/materials/us-15-Seaborn-Exploiting-The-DRAM-Rowhammer-Bug-To-Gain-Kernel-Privileges-wp.pdf
 - [ ] 2018 | bh-usa | Meltdown: Basics, Details, Consequences |
-- [ ] 2022 | bh-usa | Cautious! A New Exploitation Method! No Pipe but as Nasty as Dirty Pipe (DirtyCred) | https://i.blackhat.com/USA-22/Thursday/US-22-Lin-Cautious-A-New-Exploitation-Method.pdf
+- [x] 2022 | bh-usa | Cautious! A New Exploitation Method! No Pipe but as Nasty as Dirty Pipe (DirtyCred) | https://i.blackhat.com/USA-22/Thursday/US-22-Lin-Cautious-A-New-Exploitation-Method.pdf → summaries/2022-bh-usa/dirtycred-kernel-credential-swap.md
