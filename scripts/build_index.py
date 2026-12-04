@@ -65,7 +65,8 @@ def sync_queue(entries):
     for i, line in enumerate(lines):
         parts = [p.strip() for p in line.split("|")]
         if line.startswith("- [ ]") and len(parts) >= 3 and norm(parts[2]) in done:
-            lines[i] = "- [x]" + line[5:].rstrip() + f" → {done[norm(parts[2])]}"
+            path = done[norm(parts[2])]
+            lines[i] = "- [x]" + line[5:].rstrip() + f" → [{path}]({path})"
             fixed += 1
     if fixed:
         QUEUE.write_text("\n".join(lines) + "\n", encoding="utf-8")

@@ -57,7 +57,7 @@
 
 ## 過去の重要な発表
 
-- [x] 2015 | bh-usa | Remote Exploitation of an Unaltered Passenger Vehicle | https://www.ioactive.com/pdfs/IOActive_Remote_Car_Hacking.pdf → summaries/2015-bh-usa/jeep-remote-exploitation.md
+- [x] 2015 | bh-usa | Remote Exploitation of an Unaltered Passenger Vehicle | https://www.ioactive.com/pdfs/IOActive_Remote_Car_Hacking.pdf → [summaries/2015-bh-usa/jeep-remote-exploitation.md](summaries/2015-bh-usa/jeep-remote-exploitation.md)
 - [ ] 2015 | bh-usa | Stagefright: Scary Code in the Heart of Android | https://blackhat.com/docs/us-15/materials/us-15-Drake-Stagefright-Scary-Code-In-The-Heart-Of-Android.pdf
 - [ ] 2017 | bh-usa | Free-Fall: Hacking Tesla from Wireless to CAN Bus | https://www.blackhat.com/docs/us-17/thursday/us-17-Nie-Free-Fall-Hacking-Tesla-From-Wireless-To-CAN-Bus-wp.pdf
 - [ ] 2017 | bh-usa | Broadpwn: Remotely Compromising Android and iOS via a Bug in Broadcom's Wi-Fi Chipsets | https://www.blackhat.com/docs/us-17/thursday/us-17-Artenstein-Broadpwn-Remotely-Compromising-Android-And-iOS-Via-A-Bug-In-Broadcoms-Wifi-Chipsets-wp.pdf
@@ -68,4 +68,4 @@
 - [ ] 2023 | bh-eu | LogoFAIL: Security Implications of Image Parsing During System Boot |
 - [ ] 2015 | bh-usa | Exploiting the DRAM Rowhammer Bug to Gain Kernel Privileges | https://www.blackhat.com/docs/us-15/materials/us-15-Seaborn-Exploiting-The-DRAM-Rowhammer-Bug-To-Gain-Kernel-Privileges-wp.pdf
 - [ ] 2018 | bh-usa | Meltdown: Basics, Details, Consequences |
-- [x] 2022 | bh-usa | Cautious! A New Exploitation Method! No Pipe but as Nasty as Dirty Pipe (DirtyCred) | https://i.blackhat.com/USA-22/Thursday/US-22-Lin-Cautious-A-New-Exploitation-Method.pdf → summaries/2022-bh-usa/dirtycred-kernel-credential-swap.md
+- [x] 2022 | bh-usa | Cautious! A New Exploitation Method! No Pipe but as Nasty as Dirty Pipe (DirtyCred) | https://i.blackhat.com/USA-22/Thursday/US-22-Lin-Cautious-A-New-Exploitation-Method.pdf → [summaries/2022-bh-usa/dirtycred-kernel-credential-swap.md](summaries/2022-bh-usa/dirtycred-kernel-credential-swap.md)
