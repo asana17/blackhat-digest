@@ -8,10 +8,9 @@
    - 書かれていなければ WebSearch で「タイトル + Black Hat + 年 + pdf」を検索する。公式資料は `i.blackhat.com` または `blackhat.com/docs` にあることが多い。
    - 資料が見つからない場合は、発表者のブログや信頼できる報道記事を使い、front matter の `source_type` を `secondary` にする。
    - どれも見つからない場合はサマリを作らず、queue.md の該当行を `- [?]` に変えて次の項目に進む。
-3. `summaries/<年>-<イベント>/<ファイル名>.md` にサマリを書く。
+3. `summaries/<年>-<イベント>/<主タグ>/<ファイル名>.md` にサマリを書く。
 4. queue.md の処理した行を `- [x]` に変え、行末に ` → [summaries/...md](summaries/...md)` の形でサマリへのリンクを追記する。
 
-topics/ は書き換えない(ワークフローの後続ステップで自動生成する)。
 queue.md への発表の追加は別のワークフロー(refill-queue.yml、月1回)が行う。要約の実行では行の状態とURLだけを更新する。
 
 ## キューの補充(refill-queue.yml から実行されたときだけ行う)
@@ -32,7 +31,9 @@ queue.md への発表の追加は別のワークフロー(refill-queue.yml、月
 
 ## フォルダ名とファイル名
 
-- フォルダ: `<年>-<イベント>`。イベントは `bh-usa`、`bh-eu`、`bh-asia` のいずれか。例: `2026-bh-usa`
+- フォルダ: `<年>-<イベント>/<主タグ>`。例: `2026-bh-usa/automotive`
+  - イベントは `bh-usa`、`bh-eu`、`bh-asia` のいずれか。
+  - 主タグは front matter の `tags` の先頭。最も中心となる分野を先頭に書く。
 - ファイル名: 英タイトルを英小文字とハイフンで3〜6語に縮めたもの。例: `jeep-remote-exploitation.md`
 
 ## front matter
