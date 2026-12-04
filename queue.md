@@ -1,19 +1,28 @@
 # 読む順番
 
-上から順に処理する。月1回のワークフロー(refill-queue.yml)が、資料PDFが公開済みの対象分野の発表を先頭に追加する。手で追加・並べ替え・削除してもよい。
+上から順に処理する。月1回のワークフロー(refill-queue.yml)が、資料PDFが公開済みの対象分野の発表を該当イベントの節に追加する。手で追加・並べ替え・削除してもよい。
 
 書式: `- [ ] 年 | イベント | タイトル | 資料URL(不明なら空欄)`
 状態: `[ ]` 未処理、`[x]` 処理済み、`[?]` 資料が見つからない
 
-## 自動追加: Black Hat USA 2026(2026-12-04)
+## Black Hat Europe 2026
 
-- [ ] 2026 | bh-usa | Exploring the EL2 Attack Surface: From Vulnerability to Full System Compromise (ON-DEMAND ONLY) | https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Resery-Exploring-the-EL2-Attack-Surface.pdf
-- [ ] 2026 | bh-usa | From 8 Bytes to Full Compromise: AI-Assisted Exploitation of a Widespread USB Flaw in a Multi-SE Hardware Wallet (ON-DEMAND ONLY) | https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Cheng-From-8-Bytes-to-Full-Slides.pdf
-- [ ] 2026 | bh-usa | When BPF Blinding Goes Dark: Smuggling Raw Gadgets into the Linux Kernel (ON-DEMAND ONLY) | https://i.blackhat.com/BH-USA-26/Presentations/BPF-Blinding-BlackHat-USA-2026.pdf
-- [ ] 2026 | bh-usa | Surveillance as a Service: LightSpy's 72 Servers, Router Implants, and Operators Eating Out for Fried Chicken Forensics | https://i.blackhat.com/BH-USA-26/Presentations/US-26-Bestuzhev-Surveillance%20as%20a%20Service%20Ligh.pdf
-- [ ] 2026 | bh-usa | Spaghettifying DRAM: Breaking Everything with Memory Collision Exploitation (ON-DEMAND ONLY) | https://i.blackhat.com/BH-USA-26/Presentations/US-26-Domas-Spaghettifying-DRAM-REV01.pdf
+- [ ] 2026 | bh-eu | Unlocking Cars in 2026: Reconstructing Firmwares Through RF Reverse Engineering |
+- [ ] 2026 | bh-eu | IonStack: 1-Click Browser to Kernel Full-Chain to Get Root Shell on Android 17 |
+- [ ] 2026 | bh-eu | Sight Unseen: Exploiting TCL RayNeo X3 Pro Android AR Smart Glasses "Vulnerable Out of the Box" |
+- [ ] 2026 | bh-eu | Glucose in the Air: Wireless Medical IoT Without a Trust Anchor |
+- [ ] 2026 | bh-eu | Meltdown on Aisle 4: Weaponizing Retail Freezers from Internet Exposure to Sub-Zero Sabotage |
+- [ ] 2026 | bh-eu | The Core Was Suppressed, the Uncore Was Not: Leaking Intel Confidential Computing Secrets from Outside the Core |
+- [ ] 2026 | bh-eu | Phantom Bytes: A Complete Taxonomy of Linux Memory Attacks Against Modern EDR |
+- [ ] 2026 | bh-eu | Escape the Ether: Breaking Out of a VM Through a Network Accelerator Card |
+- [ ] 2026 | bh-eu | MIDImorphosis - Exploiting a Windows 11 Privilege Escalation Vulnerability with a Teensy USB Device |
+- [ ] 2026 | bh-eu | From Wind Farm to CHP Plant: The Story of Lateral Movement in a Polish Energy Sector Attack |
+- [ ] 2026 | bh-eu | Render Safe: Reverse Engineering the PackBot and FirstLook Tactical Robotics Ecosystem |
+- [ ] 2026 | bh-eu | Kinetic Prompt Injection: Agent Compromise With a Physical Blast Radius |
+- [ ] 2026 | bh-eu | Bad Connection: Global Telecom Exploitation by Covert Surveillance Actors |
+- [ ] 2026 | bh-eu | SIPConfusion: Exploiting SIP Semantic Ambiguities for Caller ID and SMS Spoofing |
 
-## 1. USA 2026(重要度が高いもの)
+## Black Hat USA 2026
 
 - [ ] 2026 | bh-usa | A 0-Click Exploit Chain for the Pixel 10 | https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Silvanovich%20Jenkins-Exploit%20Pixel%2010-Sl.pdf
 - [ ] 2026 | bh-usa | Pedal to the Bare Metal: Rehosting and Fuzzing the Tesla Wall Connector to Start a Worm | https://i.blackhat.com/BH-USA-26/Presentations/US-26-Scharnowski-Pedal_to_the_Bare_Metal.pdf
@@ -25,9 +34,11 @@
 - [ ] 2026 | bh-usa | Tiny Chips, Big Leaks: Breaking TrustZone-M with Single-Stepping Attacks | https://i.blackhat.com/BH-USA-26/Presentations/USA26-Rodrigues-Tiny-Chips-Big-Leaks.pdf
 - [ ] 2026 | bh-usa | Zero-Day Provisioning: Chaining TP-Link ZTP Vulnerabilities for Infiltrating Networks | https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Dashevskyi-ZeroDayProvisioning-Slides.pdf
 - [ ] 2026 | bh-usa | Root From Kilometers Away: Ubiquiti AirMax RCE | https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Aznarez-Root%20From%20Kilometers%20Away-Slide.pdf
-
-## 2. USA 2026(残り)
-
+- [ ] 2026 | bh-usa | Exploring the EL2 Attack Surface: From Vulnerability to Full System Compromise (ON-DEMAND ONLY) | https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Resery-Exploring-the-EL2-Attack-Surface.pdf
+- [ ] 2026 | bh-usa | From 8 Bytes to Full Compromise: AI-Assisted Exploitation of a Widespread USB Flaw in a Multi-SE Hardware Wallet (ON-DEMAND ONLY) | https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Cheng-From-8-Bytes-to-Full-Slides.pdf
+- [ ] 2026 | bh-usa | When BPF Blinding Goes Dark: Smuggling Raw Gadgets into the Linux Kernel (ON-DEMAND ONLY) | https://i.blackhat.com/BH-USA-26/Presentations/BPF-Blinding-BlackHat-USA-2026.pdf
+- [ ] 2026 | bh-usa | Surveillance as a Service: LightSpy's 72 Servers, Router Implants, and Operators Eating Out for Fried Chicken Forensics | https://i.blackhat.com/BH-USA-26/Presentations/US-26-Bestuzhev-Surveillance%20as%20a%20Service%20Ligh.pdf
+- [ ] 2026 | bh-usa | Spaghettifying DRAM: Breaking Everything with Memory Collision Exploitation (ON-DEMAND ONLY) | https://i.blackhat.com/BH-USA-26/Presentations/US-26-Domas-Spaghettifying-DRAM-REV01.pdf
 - [ ] 2026 | bh-usa | Breaking Hardware CFI with Sigreturn | https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Ben-Bassat-Breaking-Hardware-CFI-with-Sigreturn-Slides-%20REV-01.pdf
 - [ ] 2026 | bh-usa | Apple macOS Kernel Exploitation with MIE: Building on the Ashes of 100 Vulnerabilities | https://i.blackhat.com/BH-USA-26/Presentations/US-26-Blazakis-Apple-macOS-Kernel-Wednesday-REV-01.pdf
 - [ ] 2026 | bh-usa | Forgotten but Not Gone: Unauthenticated RCEs and LPEs in Legacy Linux Services | https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Ben%20Yizhak-Forgotten%20but%20Not%20Gone%20Unaut.pdf
@@ -44,24 +55,7 @@
 - [ ] 2026 | bh-usa | Hunting LANDFALL: From Overlooked Images to State-Linked Mobile Spyware | https://i.blackhat.com/BH-USA-26/Presentations/Itay%20Cohen%20_%20Black%20Hat%202026%20-%20Landfall.pdf
 - [ ] 2026 | bh-usa | LANJack: Turning Ads into IoT Recon Tools | https://i.blackhat.com/BH-USA-26/Presentations/USA-26-Pedael-LANJack-WP.pdf
 
-## 3. Europe 2026(会期は2026年12月9〜10日。資料公開後に処理)
-
-- [ ] 2026 | bh-eu | Unlocking Cars in 2026: Reconstructing Firmwares Through RF Reverse Engineering |
-- [ ] 2026 | bh-eu | IonStack: 1-Click Browser to Kernel Full-Chain to Get Root Shell on Android 17 |
-- [ ] 2026 | bh-eu | Sight Unseen: Exploiting TCL RayNeo X3 Pro Android AR Smart Glasses "Vulnerable Out of the Box" |
-- [ ] 2026 | bh-eu | Glucose in the Air: Wireless Medical IoT Without a Trust Anchor |
-- [ ] 2026 | bh-eu | Meltdown on Aisle 4: Weaponizing Retail Freezers from Internet Exposure to Sub-Zero Sabotage |
-- [ ] 2026 | bh-eu | The Core Was Suppressed, the Uncore Was Not: Leaking Intel Confidential Computing Secrets from Outside the Core |
-- [ ] 2026 | bh-eu | Phantom Bytes: A Complete Taxonomy of Linux Memory Attacks Against Modern EDR |
-- [ ] 2026 | bh-eu | Escape the Ether: Breaking Out of a VM Through a Network Accelerator Card |
-- [ ] 2026 | bh-eu | MIDImorphosis - Exploiting a Windows 11 Privilege Escalation Vulnerability with a Teensy USB Device |
-- [ ] 2026 | bh-eu | From Wind Farm to CHP Plant: The Story of Lateral Movement in a Polish Energy Sector Attack |
-- [ ] 2026 | bh-eu | Render Safe: Reverse Engineering the PackBot and FirstLook Tactical Robotics Ecosystem |
-- [ ] 2026 | bh-eu | Kinetic Prompt Injection: Agent Compromise With a Physical Blast Radius | https://i.blackhat.com/BH-USA-26/Presentations/BH%2726_Kinetic_Prompt_Injection.pdf
-- [ ] 2026 | bh-eu | Bad Connection: Global Telecom Exploitation by Covert Surveillance Actors |
-- [ ] 2026 | bh-eu | SIPConfusion: Exploiting SIP Semantic Ambiguities for Caller ID and SMS Spoofing |
-
-## 4. 過去の重要な発表
+## 過去の重要な発表
 
 - [x] 2015 | bh-usa | Remote Exploitation of an Unaltered Passenger Vehicle | https://www.ioactive.com/pdfs/IOActive_Remote_Car_Hacking.pdf → summaries/2015-bh-usa/jeep-remote-exploitation.md
 - [ ] 2015 | bh-usa | Stagefright: Scary Code in the Heart of Android | https://blackhat.com/docs/us-15/materials/us-15-Drake-Stagefright-Scary-Code-In-The-Heart-Of-Android.pdf
