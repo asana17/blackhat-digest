@@ -14,11 +14,11 @@
 
 ## USENIX Security 2026
 
-- [ ] 2026 | usenix-sec | [BLE Theft Auto: Evaluating the Security of Aftermarket BLE-based Automotive Remote Control Systems](https://www.usenix.org/system/files/usenixsecurity26-yu-jerry.pdf)
+- [x] 2026 | usenix-sec | [BLE Theft Auto: Evaluating the Security of Aftermarket BLE-based Automotive Remote Control Systems](https://www.usenix.org/system/files/usenixsecurity26-yu-jerry.pdf) → [summaries/2026-usenix-sec/automotive/ble-aftermarket-car-remote.md](summaries/2026-usenix-sec/automotive/ble-aftermarket-car-remote.md)
 
 ## DEF CON 2026
 
-- [ ] 2026 | defcon | [TEE.fail: Breaking Trusted Execution Environments via DDR5 Memory Bus Interposition](https://media.defcon.org/DEF%20CON%2034/DEF%20CON%2034%20presentations/DEF%20CON%2034%20-%20Daniel%20Genkin%2C%20Jalen%20Chuang%20-%20TEE.fail%20Breaking%20Trusted%20Execution%20Environments%20via%20DDR5%20Memory%20Bus%20Interposition%20-%20TEEFail%20v1.pdf)
+- [x] 2026 | defcon | [TEE.fail: Breaking Trusted Execution Environments via DDR5 Memory Bus Interposition](https://media.defcon.org/DEF%20CON%2034/DEF%20CON%2034%20presentations/DEF%20CON%2034%20-%20Daniel%20Genkin%2C%20Jalen%20Chuang%20-%20TEE.fail%20Breaking%20Trusted%20Execution%20Environments%20via%20DDR5%20Memory%20Bus%20Interposition%20-%20TEEFail%20v1.pdf) → [summaries/2026-defcon/cpu-hw/tee-fail-ddr5-interposition.md](summaries/2026-defcon/cpu-hw/tee-fail-ddr5-interposition.md)
 
 ## Black Hat USA 2026
 
@@ -78,7 +78,7 @@
 ## 過去の重要な発表
 
 - [x] 2015 | bh-usa | [Remote Exploitation of an Unaltered Passenger Vehicle](https://www.ioactive.com/pdfs/IOActive_Remote_Car_Hacking.pdf) → [summaries/2015-bh-usa/automotive/jeep-remote-exploitation.md](summaries/2015-bh-usa/automotive/jeep-remote-exploitation.md)
-- [ ] 2015 | bh-usa | [Stagefright: Scary Code in the Heart of Android](https://blackhat.com/docs/us-15/materials/us-15-Drake-Stagefright-Scary-Code-In-The-Heart-Of-Android.pdf)
+- [x] 2015 | bh-usa | [Stagefright: Scary Code in the Heart of Android](https://blackhat.com/docs/us-15/materials/us-15-Drake-Stagefright-Scary-Code-In-The-Heart-Of-Android.pdf) → [summaries/2015-bh-usa/android/stagefright-android-media.md](summaries/2015-bh-usa/android/stagefright-android-media.md)
 - [ ] 2017 | bh-usa | [Free-Fall: Hacking Tesla from Wireless to CAN Bus](https://www.blackhat.com/docs/us-17/thursday/us-17-Nie-Free-Fall-Hacking-Tesla-From-Wireless-To-CAN-Bus-wp.pdf)
 - [ ] 2017 | bh-usa | [Broadpwn: Remotely Compromising Android and iOS via a Bug in Broadcom's Wi-Fi Chipsets](https://www.blackhat.com/docs/us-17/thursday/us-17-Artenstein-Broadpwn-Remotely-Compromising-Android-And-iOS-Via-A-Bug-In-Broadcoms-Wifi-Chipsets-wp.pdf)
 - [ ] 2020 | bh-usa | Ripple20 (Treck TCP/IP stack)
