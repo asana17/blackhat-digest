@@ -25,8 +25,12 @@ def main():
     fixed = 0
     for i, line in enumerate(lines):
         parts = [x.strip() for x in line.split("|")]
-        if line.startswith("- [ ]") and len(parts) >= 3 and norm(parts[2]) in done:
-            path = done[norm(parts[2])]
+        if not line.startswith("- [ ]") or len(parts) < 3:
+            continue
+        m = re.match(r"^\[(.*)\]\(.*\)$", parts[2])
+        title = m.group(1) if m else parts[2]
+        if norm(title) in done:
+            path = done[norm(title)]
             lines[i] = "- [x]" + line[5:].rstrip() + f" → [{path}]({path})"
             fixed += 1
     if fixed:
