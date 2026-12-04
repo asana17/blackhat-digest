@@ -1,4 +1,4 @@
-"""summaries/ の front matter から README.md の一覧と topics/*.md を作り直す。
+"""summaries/ の front matter から topics/*.md(分野別の一覧)を作り直す。
 
 あわせて、サマリがある発表の queue.md の行を処理済み([x])にそろえる。
 """
@@ -8,10 +8,7 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SUMMARIES = ROOT / "summaries"
 TOPICS = ROOT / "topics"
-README = ROOT / "README.md"
 QUEUE = ROOT / "queue.md"
-START = "<!-- INDEX:START -->"
-END = "<!-- INDEX:END -->"
 
 TAGS = {
     "iot": "IoT",
@@ -80,10 +77,6 @@ def main():
     entries.sort(key=lambda e: (e.get("read_date", ""), e["path"]), reverse=True)
     sync_queue(entries)
 
-    body = "\n".join([HEADER] + [row(e, "") for e in entries])
-    readme = README.read_text(encoding="utf-8")
-    readme = re.sub(re.escape(START) + ".*?" + re.escape(END), f"{START}\n{body}\n{END}", readme, flags=re.S)
-    README.write_text(readme, encoding="utf-8")
 
     TOPICS.mkdir(exist_ok=True)
     for tag, label in TAGS.items():
