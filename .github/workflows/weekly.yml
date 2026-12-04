@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: weekly-summaries
+  group: blackhat-digest
   cancel-in-progress: false
 
 jobs:
