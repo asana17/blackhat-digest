@@ -1,0 +1,47 @@
+name: Refill Classics
+
+on:
+  schedule:
+    # 毎年1月15日 21:17 UTC(日本時間 16日 6:17)
+    - cron: "17 21 15 1 *"
+  workflow_dispatch:
+
+concurrency:
+  group: blackhat-digest
+  cancel-in-progress: false
+
+jobs:
+  refill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            CLAUDE.md の「過去の重要な発表の補充」の手順に従い、queue.md に発表を追加する。
+            queue.md 以外のファイルは編集しない。git の操作はしない。
+          claude_args: |
+            --model claude-opus-5-5
+            --max-turns 120
+            --allowedTools "WebSearch,WebFetch,Read,Edit,Glob,Grep"
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add queue.md
+          if git diff --cached --quiet; then
+            echo "変更なし"
+            exit 0
+          fi
+          git commit -m "Refill classics $(date -u +%Y-%m-%d)"
+          git pull --rebase -X ours origin main
+          git push origin main
