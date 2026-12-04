@@ -12,7 +12,23 @@
 4. queue.md の処理した行を `- [x]` に変え、行末に ` → summaries/...md` を追記する。
 
 README.md と topics/ は書き換えない(ワークフローの後続ステップで自動生成する)。
-queue.md への発表の追加は別のワークフロー(refill-queue.yml)が行う。要約の実行では行の状態とURLだけを更新する。
+queue.md への発表の追加は別のワークフロー(refill-queue.yml、月1回)が行う。要約の実行では行の状態とURLだけを更新する。
+
+## キューの補充(refill-queue.yml から実行されたときだけ行う)
+
+1. 終了済みのBlack Hat(USA、Europe、Asia)のうち、今年と前年の開催回を対象にする。
+2. 各回の発表資料を WebSearch で探す。検索語の例:
+   - `site:i.blackhat.com BH-USA-26 Presentations`
+   - `Black Hat Europe 2026 briefings slides pdf`
+   公式資料のURLは `i.blackhat.com` か `blackhat.com/docs` で始まる。
+3. 次の条件をすべて満たす発表を追加する。
+   - 公式の資料PDF(スライドかホワイトペーパー)のURLが見つかった。
+   - 内容がタグ表のいずれかの分野に当たる(AIだけが主題の発表は除く)。
+   - queue.md にも summaries/ のサマリの `title` にも、同じ発表がない(タイトルの大文字小文字や記号の違いは無視して比べる)。
+4. 追加先は queue.md の最初の `## ` 見出しの直前。イベントごとに `## 自動追加: Black Hat USA 2026(YYYY-MM-DD)` の見出しを付ける。
+5. 行の書式は `- [ ] 年 | bh-usa | 公式の英語タイトル | 資料PDFのURL`。URLの空白は `%20` にする。
+6. 1回の補充で追加するのは最大30本。分野の重要度が高いもの(実機への攻撃、広く使われる製品の脆弱性)を優先して上に並べる。
+7. 既存の行は、URLが空の未処理行にURLを補う以外は変更しない。サマリは書かない。
 
 ## フォルダ名とファイル名
 

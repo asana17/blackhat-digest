@@ -2,8 +2,8 @@ name: Refill Queue
 
 on:
   schedule:
-    # 毎週日曜 21:17 UTC(要約ワークフローの1時間前)
-    - cron: "17 21 * * 0"
+    # 毎月1日 21:17 UTC(日本時間 2日 6:17)
+    - cron: "17 21 1 * *"
   workflow_dispatch:
 
 concurrency:
@@ -13,16 +13,25 @@ concurrency:
 jobs:
   refill:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 60
     permissions:
       contents: write
+      id-token: write
     steps:
       - uses: actions/checkout@v6
         with:
           fetch-depth: 0
 
-      - name: Refill queue.md from Black Hat sessions.json
-        run: python3 scripts/refill_queue.py
+      - uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            CLAUDE.md の「キューの補充」の手順に従い、queue.md に発表を追加する。
+            queue.md 以外のファイルは編集しない。git の操作はしない。
+          claude_args: |
+            --model claude-opus-5-5
+            --max-turns 80
+            --allowedTools "WebSearch,WebFetch,Read,Edit,Glob,Grep"
 
       - name: Commit
         run: |
@@ -31,8 +40,8 @@ jobs:
           git add queue.md
           if git diff --cached --quiet; then
             echo "変更なし"
-          else
-            git commit -m "Refill queue $(date -u +%Y-%m-%d)"
-            git pull --rebase -X ours origin main
-            git push origin main
+            exit 0
           fi
+          git commit -m "Refill queue $(date -u +%Y-%m-%d)"
+          git pull --rebase -X ours origin main
+          git push origin main
